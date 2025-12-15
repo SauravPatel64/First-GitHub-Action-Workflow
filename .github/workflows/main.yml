@@ -1,0 +1,18 @@
+# workflow name
+name: Saurav Patel
+
+#event
+on:
+  push:
+    branches: [ main ]
+
+# JOB kaam kya karna hai
+# firstly job fir job name
+jobs:
+   demo:   
+      runs-on: ubuntu-latest
+
+      # task bataoo step
+      steps:
+        - name: Greetings
+          run: echo "Hello From Gaurav"
